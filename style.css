@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*estiliza o primeiro filho*/
+li:first-child {
+    color: red;
+}
+
+/*estiliza o último filho*/
+li:last-child {
+    color: rgb(2, 128, 2);
+}  
+
+/*estiliza o primeiro de seu tipo*/
+span:first-of-type {
+    color: grey;
+}
+
+/*estiliza o último de seu tipo*/
+p:last-of-type {
+    color: blue;
+}
+
+/*estiliza todos os flhos, menos o primeiro*/
+li:not(:first-child) {
+    color: orange;
+}
+
+/*estiliza o terceiro filho*/
+li:nth-child(3) {
+    color: purple;
+}
+
+/*estiliza o penúltimo filho*/
+li:nth-last-child(2) {
+    color: brown;
+}
